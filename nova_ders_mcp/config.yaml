@@ -1,0 +1,17 @@
+name: Nova Ders Belgeleri
+version: "1.0.0"
+slug: nova_ders_mcp
+description: xiaozhi chatbot için Drive'daki ders PDF'lerini MCP tool'u olarak sunar
+url: https://github.com/atilcelik/ha-nova-ders-addon
+arch:
+  - aarch64
+  - amd64
+startup: application
+boot: auto
+init: false
+options:
+  token: ""
+  drive_klasoru: ""
+schema:
+  token: password
+  drive_klasoru: str
